@@ -21,10 +21,68 @@ nlp_dsl_project/
 
 ---
 
-## 🚀 How to Run the Project
+##  How to Run the Project
 
 ### Step 1: Install Requirements
 Make sure you have Python 3 and pandas installed:
 
-```bash
-pip install pandas
+## 🔹 Sample Input (Natural Language)
+
+
+
+Buy when close price is greater than 20-day SMA and volume is above 1 million.
+Exit when close falls below SMA.
+
+
+---
+
+## 🔹 Sample Output
+
+
+
+Trades:
+{'entry_date': '2023-01-02', 'exit_date': '2023-01-03', 'entry_price': 107, 'exit_price': 109, 'profit': 2}
+
+Backtest Report:
+Total Return: 2
+Max Drawdown: 0
+Number of Trades: 1
+
+
+---
+
+## 🔹 Technologies Used
+
+- Python
+- Pandas
+- NLP Rule Parsing
+- Technical Indicators
+- Domain Specific Language (DSL)
+- Algorithmic Trading Logic
+
+---
+
+## 🔹 Use Cases
+
+- Quantitative Trading Research
+- NLP-based Automation Systems
+- Financial Strategy Prototyping
+- AI in FinTech Applications
+
+---
+
+## 🔹 Future Improvements
+
+- Support for more indicators (RSI, MACD)
+- Deep Learning based NLP parser
+- Web-based UI
+- Live market data integration
+- Risk management module
+
+---
+
+##  Author
+
+Aakash  
+Electrical & Electronics Engineering  
+IIT Guwahati  
